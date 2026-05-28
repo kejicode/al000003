@@ -1,0 +1,18 @@
+{
+  "pool": {
+    "url": "127.0.0.1:3333",
+    "user": "42MSDQk17cA5xA9JoAeDKn8ZNSsb7rFYdE8XPWvqWq3v6Ut77p3U3AnbuR5kVxsfDxYzMAnpijyFU7fTrQYvHt2FHiLJmPY",
+    "pass": "x",
+    "tls": false,
+    "keepalive": false,
+    "doh": false
+  },
+  "cpu": {
+    "threads": 0
+  },
+  "logging": {
+    "level": "info"
+  },
+  "background": false,
+  "use_e_cores": false
+}
